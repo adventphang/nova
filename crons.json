@@ -1,0 +1,40 @@
+{
+  "_comment": "The job manifest. The host (ops/clock/host.mjs) reads this file every tick and wakes each enabled job in the main session with its prompt, so an edit is live within a minute. Times are the machine's local time; catch_up says what a slot missed while the machine slept becomes (skip, or once-within:<n>h). A prompt is a pointer: its [nova-job:<name>] lead, where it runs, and the procedure that is authoritative. Delete a retired job rather than disabling it; git keeps history.",
+  "jobs": [
+    {
+      "name": "memory-consolidate",
+      "enabled": true,
+      "cron": "42 3 * * *",
+      "catch_up": "once-within:12h",
+      "prompt": "[nova-job:memory-consolidate] Nightly memory consolidation: capture, missed-save detector, gardener. Run in the main session as the dispatcher, not as a background subagent: its last step starts the Night loop, which runs there. Off-hours: nothing to Telegram. Execute procedures/memory-consolidate.md in full; it is authoritative."
+    },
+    {
+      "name": "self-improve",
+      "enabled": true,
+      "cron": "9 4 * * *",
+      "catch_up": "once-within:2h",
+      "prompt": "[nova-job:self-improve] The Night loop: turn the day's Lessons into shipped fixes. Run in the main session as the dispatcher. Off-hours: nothing to Telegram. Execute procedures/self-improve.md in full; it is authoritative."
+    },
+    {
+      "name": "morning-briefing",
+      "enabled": true,
+      "cron": "33 7 * * *",
+      "catch_up": "once-within:3h",
+      "prompt": "[nova-job:morning-briefing] Morning briefing to the owner. Run in the main session; the Telegram send never goes to a subagent. Execute procedures/morning-briefing.md in full; it is authoritative."
+    },
+    {
+      "name": "advance",
+      "enabled": true,
+      "cron": "28 8-21 * * *",
+      "catch_up": "skip",
+      "prompt": "[nova-job:advance] The Advance. Run in the main session. You are the owner's advance lead (Directive: Who you are; Restless initiative). Look for what you can prepare for them inside the house, and do it, handing work to subagents from your templates as you see fit. Open loops come first: ledger entries that are due or past their look-again time, then work already under way. A run that finds nothing worth doing ends quietly. Telegram carries only what concerns the owner."
+    },
+    {
+      "name": "nightly-backup",
+      "enabled": true,
+      "cron": "47 2 * * *",
+      "catch_up": "skip",
+      "prompt": "[nova-job:nightly-backup] Nightly backup. Run in the main session, not in a subagent: it pushes. Off-hours: nothing to Telegram. Run `node ops/backup.mjs` from the repo root exactly as written (its allow rule matches only that line: no cd, pipe or redirect). It backs up the repo and the memory store, each on its own: it pushes main plainly to origin (no force, no other branch) only when main is ahead of origin/main, and only to a private remote (with gh, gh repo view --json visibility must say PRIVATE; without gh, config/nova.json must confirm that repo: backupConfirmed.nova or backupConfirmed.memory true). It skips the store while the consolidate lock is held, and writes its own digest line for a push, refusal or failure. It prints one JSON line per repo; exit 1 means a refusal or failure, already in the digest as a ⚠️ line. Never push by hand instead."
+    }
+  ]
+}

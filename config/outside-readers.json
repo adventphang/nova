@@ -1,0 +1,4 @@
+{
+  "_comment": "Helpers under procedures/ whose output is someone else's content (mail, web pages, chat). The memory system treats a turn that ran one as reading from outside, so nothing in it becomes a ruling. Add each new reader helper's file name, relative to procedures/.",
+  "helpers": []
+}

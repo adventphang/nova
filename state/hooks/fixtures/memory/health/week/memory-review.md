@@ -1,0 +1,2 @@
+- [2026-10-11] ADD api-notes — applier scrub refused the write: credential in rule at line 1, col 9 (refused): drop it
+- [2026-10-15] UPDATE amounts-in-gbp — influence cap — amounts-in-gbp is the owner's ruling; only a newer anchored ruling from the owner changes it

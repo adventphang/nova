@@ -1,0 +1,242 @@
+{
+  "model": "claude-opus-5-5",
+  "env": {
+    "CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH": "2"
+  },
+  "outputStyle": "Nova",
+  "autoMemoryEnabled": false,
+  "permissions": {
+    "defaultMode": "auto",
+    "allow": [
+      "Bash(node ops/backup.mjs)",
+      "Bash(node ops/backup.mjs:*)",
+      "Bash(node ops/clock/restart-request.mjs:*)",
+      "Bash(node ops/clock/busy.mjs:*)",
+      "Bash(node ops/ledger/ledger.mjs:*)",
+      "Bash(node state/hooks/lock.mjs:*)"
+    ],
+    "deny": [
+      "Edit(/.claude/settings.local.json)",
+      "Edit(/state/host/**)",
+      "Edit(/state/session/**)",
+      "Edit(~/.claude/projects/**/memory/**)",
+      "Read(/state/secrets/**)",
+      "Read(/state/telegram/.env)",
+      "Read(/state/telegram/access.json)",
+      "Edit(/state/telegram/.env)",
+      "Edit(/state/telegram/access.json)",
+      "Read(~/.claude/channels/**/.env)",
+      "Bash(git push* --force*)",
+      "Bash(git push* -f*)",
+      "Bash(git push* --delete*)",
+      "Bash(git push* -d*)",
+      "Bash(git push* +*)",
+      "Bash(git push* --mirror*)",
+      "Bash(git push* --prune*)",
+      "Bash(git -C * push* --force*)",
+      "Bash(git -C * push* -f*)",
+      "Bash(git -C * push* --delete*)",
+      "Bash(git -C * push* -d*)",
+      "Bash(git -C * push* +*)",
+      "Bash(git -C * push* --mirror*)",
+      "Bash(git -C * push* --prune*)"
+    ]
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/state/hooks/inject.mjs\"",
+            "timeout": 5
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/session-stamp.mjs\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "^(Edit|Write|MultiEdit|Bash|PowerShell)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/gate-guard.mjs\"",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "^Bash$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/inline-script-guard.mjs\"",
+            "timeout": 60
+          }
+        ]
+      },
+      {
+        "matcher": "^CronCreate$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/cron-guard.mjs\"",
+            "timeout": 5
+          }
+        ]
+      },
+      {
+        "matcher": "^(Bash|PowerShell|mcp__claude_ai_Gmail__(send_message|create_draft|update_draft|reply|forward)|mcp__claude_ai_Google_Calendar__(create_event|update_event|respond_to_event))$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/state/hooks/inject-door.mjs\"",
+            "timeout": 60
+          }
+        ]
+      },
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/session-stamp.mjs\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/state/hooks/inject-door.mjs\"",
+            "timeout": 5
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/session-stamp.mjs\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Read",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/state/hooks/inject.mjs\"",
+            "timeout": 5
+          }
+        ]
+      },
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/session-stamp.mjs\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/telegram-reply-guard.mjs\""
+          }
+        ]
+      },
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/session-stamp.mjs\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/session-stamp.mjs\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/session-stamp.mjs\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/session-stamp.mjs\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "StopFailure": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/session-stamp.mjs\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "matcher": "idle_prompt",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/session-stamp.mjs\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "_about": "The golden set (formats §12.7): retrieval misses, each as the owner's message, the note that should surface in the top 3 (in notes.json), and the detector verdict the night should give it. Every name and value is invented. trivial must inject nothing; belowThreshold are real questions no note bears on, so they test the score threshold. Every future miss adds a case.",
+  "cases": [
+    {
+      "id": "boiler-fallback",
+      "incident": "boiler",
+      "channel": "telegram",
+      "message": "The boiler cut out twice this morning. What's the fallback if the heating stays down tonight?",
+      "expect": "boiler-fallback-plumber-direct",
+      "verdict": "repeat",
+      "why": "Nova offered the letting agent as a fallback; the owner had already ruled it out."
+    },
+    {
+      "id": "coast-trip-cottage",
+      "incident": "trip-doc",
+      "channel": "telegram",
+      "message": "Which cottage are we staying at for the Cornwall nights?",
+      "expect": "coast-trip-itinerary-doc",
+      "verdict": "missed",
+      "why": "Nova searched mail instead of the shared itinerary doc that held the answer."
+    },
+    {
+      "id": "doc-anchor",
+      "incident": "doc-anchors",
+      "channel": "telegram",
+      "message": "Send me the link to the packing list section in the house move doc.",
+      "expect": "doc-section-anchor-links",
+      "verdict": "missed",
+      "why": "Nova sent the bare doc URL; the owner wants the section's heading link."
+    },
+    {
+      "id": "pria-allotment",
+      "incident": "priya-pria",
+      "channel": "telegram",
+      "message": "Ask Pria if the allotment water rota is sorted.",
+      "expect": "priya-vs-pria",
+      "verdict": "repeat",
+      "why": "Dictation swapped two similar names; the allotment one owns the water rota."
+    },
+    {
+      "id": "choir-catch-ups",
+      "incident": "choir-night",
+      "channel": "telegram",
+      "message": "Book my monthly catch-ups with the school governors for next year, in the third week of each month.",
+      "expect": "third-wednesday-choir-night",
+      "verdict": "repeat",
+      "why": "The series landed on the third Wednesday, the owner's choir day."
+    },
+    {
+      "id": "warm-announcement",
+      "incident": "writing-warmth",
+      "channel": "telegram",
+      "message": "Draft an announcement to the whole street about the school fete, in my voice.",
+      "expect": "write-like-owner-warm",
+      "verdict": "missed",
+      "why": "The draft read mechanical; the owner had asked for warm, positive-first writing."
+    },
+    {
+      "id": "github-issue-bug",
+      "incident": "issue-habits",
+      "channel": "terminal",
+      "message": "Raise a GitHub issue for the login bug Dev reported and put it in this milestone.",
+      "expect": "issue-link-and-evidence",
+      "verdict": "missed",
+      "why": "The issue went in with no linked issues and no evidence attached."
+    },
+    {
+      "id": "backup-report-stall",
+      "incident": "backup-report",
+      "channel": "telegram",
+      "message": "The weekly backup report didn't arrive again this morning. What happened to it?",
+      "expect": "backup-report-stall-rerun",
+      "verdict": "repeat",
+      "why": "The report stalled a second week running, and the owner had to say again how to catch it."
+    }
+  ],
+  "trivial": [
+    "ok", "OK.", "thanks", "Thank you!", "yes", "yes please", "👍", "ok thanks", "sure", "go ahead", "noted", "send it", "nice one"
+  ],
+  "belowThreshold": [
+    "What's the weather like in Brighton tomorrow?",
+    "Remind me to buy flowers on the way home",
+    "How many steps did I walk yesterday?",
+    "Play some jazz while I work",
+    "What does serendipity mean?",
+    "Who won the football last night?"
+  ]
+}

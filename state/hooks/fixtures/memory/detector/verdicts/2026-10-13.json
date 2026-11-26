@@ -1,0 +1,4 @@
+{"date": "2026-10-13", "verdicts": [
+  {"id": "e-c0ffee05-1013a0010000", "verdict": "one-off", "quote": null, "subject": null, "routed_to": null, "slug": null},
+  {"id": "e-c0ffee05-1013a0020000", "verdict": "repeat", "quote": "Third Wednesday is choir, never put anything on it", "subject": "personal-calendar", "routed_to": null, "slug": "third-wednesday-choir-night"}
+]}

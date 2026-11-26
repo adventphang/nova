@@ -1,0 +1,4 @@
+{
+  "_comment": "Job config the host reads every tick: jobs.<job>.runMaxMinutes (1-240) is how long a woken run counts as still going, so no slot of that job fires on top of it; a job not named here uses the host's default (60). Any other key is ignored.",
+  "jobs": {}
+}

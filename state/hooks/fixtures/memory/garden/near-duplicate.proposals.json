@@ -1,0 +1,12 @@
+{
+ "date": "2026-10-19",
+ "proposals": [
+  {
+   "op": "MERGE",
+   "keep": "fx-date-first",
+   "retire": "fx-date-check",
+   "body": "Check the FX date before the invoice run.\nThe bank posts the rate at 10:00.\nUse the rate from the bank's own page, never a search result.",
+   "why": "Both say to check the FX date before the invoice run; the second adds where the rate comes from."
+  }
+ ]
+}

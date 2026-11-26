@@ -1,0 +1,11 @@
+{
+  "requestShape": "background",
+  "requestNonInteractive": true,
+  "agentType": "nova-reviewer",
+  "description": "Synthetic child 2",
+  "toolUseId": "toolu_SYNTHC2",
+  "spawnDepth": 2,
+  "parentAgentId": "p1",
+  "model": "opus",
+  "finished": true
+}

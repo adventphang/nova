@@ -1,0 +1,11 @@
+{
+  "requestShape": "background",
+  "requestNonInteractive": true,
+  "agentType": "nova-worker",
+  "description": "Synthetic child 1",
+  "toolUseId": "toolu_SYNTHC1",
+  "spawnDepth": 2,
+  "parentAgentId": "p1",
+  "model": "sonnet",
+  "finished": true
+}

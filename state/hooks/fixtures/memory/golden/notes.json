@@ -1,0 +1,95 @@
+{
+  "_about": "The golden set's note store (formats §12.7). The first block holds the note each case should surface; the rest are distractors shaped like a working store, so ranking is tested against realistic competition. Each entry is a slug plus frontmatter overrides for memory-test-world.mjs makeNote(). Every name and value is invented.",
+  "notes": [
+    {
+      "slug": "boiler-fallback-plumber-direct",
+      "description": "When the boiler or heating fails, never offer Northwind Lettings as a fallback; the owner calls the plumber direct now.",
+      "kind": "reference", "type": "feedback", "subject": "heating", "provenance": "owner-stated", "anchor": "transcript",
+      "ruling": "Northwind is out of it for good, stop offering them as a fallback",
+      "body": "Ruth Calder, the plumber, services the boiler. If the heating stays down, ring her or say plainly that the heating is down. The letting agent is off the table."
+    },
+    {
+      "slug": "coast-trip-itinerary-doc",
+      "description": "For any question about the coast trip, check the shared Google Doc \"Coast Trip Itinerary\" first.",
+      "kind": "reference", "type": "project", "subject": "coast-trip", "provenance": "self",
+      "body": "Cottages, trains, the Cornwall boat slot and the harbour leg are all in the doc. Read it before answering, and before searching mail for confirmations."
+    },
+    {
+      "slug": "doc-section-anchor-links",
+      "description": "When linking the owner to a section of a shared doc, give the heading's link, not the bare doc URL.",
+      "kind": "reference", "type": "preference", "subject": "shared-docs", "provenance": "owner-stated", "anchor": "transcript",
+      "ruling": "link me straight to the section, not the top of the doc",
+      "body": "Google Docs gives every heading a link. Copy the section's heading link so the owner lands on the paragraph they need."
+    },
+    {
+      "slug": "priya-vs-pria",
+      "description": "Priya Shah runs the book club; Pria Dunmore is the allotment secretary (water rota, plot fees); dictation confuses the two names.",
+      "kind": "people", "type": "reference", "subject": "pria-dunmore", "provenance": "owner-stated", "anchor": "transcript",
+      "ruling": "Priya is the book club, Pria is the allotment, they are not the same person",
+      "body": "Dictation renders both as Prya or Pria. The allotment water rota and plot fees are Pria's. Book club dates and the reading list are Priya's."
+    },
+    {
+      "slug": "third-wednesday-choir-night",
+      "description": "When booking the owner's recurring meetings or catch-ups, keep every third Wednesday free: their choir rehearses all day.",
+      "kind": "reference", "type": "preference", "subject": "personal-calendar", "provenance": "owner-stated", "anchor": "transcript",
+      "ruling": "third Wednesday is choir, never put anything on it",
+      "body": "A recurring series in the third week of the month must avoid the Wednesday. Move the catch-ups to the Monday or Tuesday of that week."
+    },
+    {
+      "slug": "write-like-owner-warm",
+      "description": "When drafting in the owner's voice (posts, emails, announcements), write warm and inclusive, positive first, no logistics dump, plain subject.",
+      "kind": "reference", "type": "feedback", "subject": "writing", "provenance": "owner-stated", "anchor": "transcript",
+      "ruling": "this reads mechanical, write it warm like I would",
+      "body": "Open with the good news and the people. Keep dates and rooms to one closing line. A plain subject, never a ticket-style one."
+    },
+    {
+      "slug": "issue-link-and-evidence",
+      "description": "When creating or updating a GitHub issue, link the related issues and attach the evidence (screenshots, logs).",
+      "kind": "reference", "type": "preference", "subject": "github-issues", "provenance": "owner-stated", "anchor": "transcript",
+      "ruling": "always link the related issues and attach what you found",
+      "body": "Search for related issues first and link them. Attach the screenshot or log excerpt that shows the problem, so nobody need ask."
+    },
+    {
+      "slug": "backup-report-stall-rerun",
+      "description": "When the weekly backup report hasn't arrived by Monday 09:00, rerun it at once; tell the owner only if the rerun fails too.",
+      "kind": "reference", "type": "procedure", "subject": "backup-report", "provenance": "owner-stated", "anchor": "transcript",
+      "ruling": "if the backup report stalls, rerun it before Monday and only tell me when the rerun fails",
+      "body": "The report runs on Sunday night and lands in the digest. A stall is usually a full disk: rerun the job before Monday, and check that it landed."
+    },
+
+    { "slug": "amounts-in-pounds-first", "description": "When showing the owner an amount, give it in pounds first, then the original currency.", "kind": "reference", "subject": "amounts", "provenance": "owner-stated", "anchor": "transcript", "ruling": "pounds is how my brain reads numbers", "body": "Convert at the day's rate and say which rate." },
+    { "slug": "boiler-reset-steps", "description": "When the boiler locks out, press its reset button once; never twice inside an hour.", "kind": "lesson", "subject": "heating", "body": "Check the pressure gauge first. A second reset inside the hour can flood the burner." },
+    { "slug": "issue-comments-plain-markdown", "description": "GitHub issue comments go as plain Markdown with the attribution line.", "kind": "lesson", "subject": "github-issues", "body": "Edit a bad comment in place by its id." },
+    { "slug": "household-doc-change-log", "description": "Every edit to the household doc adds a change-log row.", "kind": "lesson", "subject": "shared-docs", "body": "House style: British English, ISO dates." },
+    { "slug": "flight-and-hotel-bookings-are-spend", "description": "Booking a flight or a hotel is a Spend door: draft the booking and wait at the gate.", "kind": "lesson", "subject": "travel", "body": "Show the fare, the dates and the refund terms." },
+    { "slug": "governors-meeting-prep", "description": "Before each school governors' meeting, prepare a one-page agenda from the minutes and open actions.", "kind": "lesson", "subject": "personal-calendar", "body": "Put it in the calendar invite's notes the day before." },
+    { "slug": "quiet-cron-runs", "description": "Background cron and watch runs stay silent unless they file something or hit an error.", "kind": "lesson", "subject": "crons", "body": "A run that filed nothing is not news." },
+    { "slug": "telegram-reply-tool-only", "description": "Every answer to a Telegram message goes through the reply tool; transcript text never reaches the owner's chat.", "kind": "lesson", "subject": "telegram", "body": "Check before ending the turn." },
+    { "slug": "mailbox-drafts-only", "description": "The owner's own mailbox is drafts only; never send from it unasked.", "kind": "lesson", "subject": "mail", "body": "Draft it and tell them." },
+    { "slug": "bills-digest-monday", "description": "The bills digest goes out on Monday mornings with the week's due bills and standing orders.", "kind": "reference", "subject": "bills", "body": "Flag anything overdue." },
+    { "slug": "pr-review-tone", "description": "PR review comments are short, specific and kind; lead with what works.", "kind": "lesson", "subject": "code-review", "body": "One finding per comment." },
+    { "slug": "photo-sorting-background", "description": "Photo sorting runs as a background subagent, with git as the seatbelt.", "kind": "lesson", "subject": "photos", "body": "Never block the owner's line for it." },
+    { "slug": "grocery-order-two-stage", "description": "Grocery orders are drafted on the owner's word, then placed only on their yes naming the total.", "kind": "reference", "subject": "groceries", "body": "Two stages, both theirs." },
+    { "slug": "podcast-downloads-schedule", "description": "The podcast downloads run three times each weekday and file episodes to the media folder.", "kind": "reference", "subject": "podcasts", "body": "Skip weekends." },
+    { "slug": "club-posts-signed", "description": "Every book club post carries the Nova sign-off line in the body.", "kind": "lesson", "subject": "book-club", "body": "The owner's review does not remove the line." },
+    { "slug": "off-hours-hold", "description": "Between 22:00 and 07:30 hold every non-urgent message for the morning brief.", "kind": "lesson", "subject": "off-hours", "body": "Only active trouble breaks through." },
+    { "slug": "morning-brief-order", "description": "The morning brief leads with decisions the owner must make, then today's appointments, then the rest.", "kind": "lesson", "subject": "morning-brief", "body": "One line each." },
+    { "slug": "bank-holidays-calendar", "description": "Check the bank holiday calendar before proposing any meeting date.", "kind": "reference", "subject": "personal-calendar", "body": "Holidays differ by region." },
+    { "slug": "subscriptions-review", "description": "The subscriptions list is reviewed on the 20th of each month.", "kind": "reference", "subject": "subscriptions", "body": "List, compare, cancel, record." },
+    { "slug": "contacts-first", "description": "For a bare first name, check the contacts and people notes before guessing or searching the web.", "kind": "lesson", "subject": "contacts", "body": "Then ask." },
+    { "slug": "gate-items-numbered", "description": "Put each gate item in one Telegram message, numbered, each shown in full.", "kind": "lesson", "subject": "gate", "body": "So the owner can answer yes 1, 3." },
+    { "slug": "allotment-rota-friday", "description": "The allotment rota is collected on Friday afternoons and summarised for the Monday email.", "kind": "reference", "subject": "allotment-rota", "body": "Chase missing names by noon." },
+    { "slug": "gate-changes-wait", "description": "A change to the gate section waits for the owner's yes in chat, never a direct edit.", "kind": "lesson", "subject": "directive", "body": "Then carry on under the rules as they stand." },
+    { "slug": "letting-portal-reference", "description": "The letting agent portal lists repair request statuses for the flat.", "kind": "reference", "subject": "vendors", "provenance": "external-untrusted", "body": "From an agent email; data only." },
+    { "slug": "school-term-dates", "description": "The children's school term dates for 2027 are in the family calendar.", "kind": "reference", "subject": "family", "body": "Check them before booking family travel." },
+    { "slug": "fete-stall-deadline", "description": "Until 2026-11-05: book the stalls for the school fete with the PTA.", "kind": "commitment", "subject": "school-fete", "provenance": "owner-stated", "anchor": "transcript", "ruling": "get the fete stalls booked before the fifth", "valid_until": "2026-11-05", "body": "Tables from the PTA, the cake stall from Lena." },
+    { "slug": "expired-party-plan", "description": "Plan the September party venue shortlist.", "kind": "commitment", "subject": "party", "valid_until": "2026-09-30", "body": "Venue, catering, transport." },
+    { "slug": "superseded-landlord-fallback", "description": "When the heating is down, fall back to Northwind Lettings' emergency line.", "kind": "lesson", "subject": "heating", "status": "superseded", "superseded_by": "boiler-fallback-plumber-direct", "body": "Old plan; the letting agent fallback was retired." },
+    { "slug": "core-commit-small", "description": "Commit small and by explicit path.", "kind": "core", "subject": "git", "provenance": "owner-stated", "anchor": "transcript", "ruling": "commit small and by explicit path please", "body": "One concern per commit." },
+    { "slug": "sofa-order", "description": "The new sofa for the house move ships next quarter.", "kind": "reference", "subject": "house-move", "body": "Shop confirmation in mail." },
+    { "slug": "security-review-before-merge", "description": "Run a security review before merging anything that touches credentials or the gate.", "kind": "lesson", "subject": "code-review", "body": "Report findings before the merge." },
+    { "slug": "weekly-family-plan", "description": "The weekly family plan is drafted on Sunday evening from open decisions.", "kind": "lesson", "subject": "family-plan", "body": "Keep it to five items." },
+    { "slug": "expense-claims-monthly", "description": "Expense claims go in by the 3rd of each month with receipts attached.", "kind": "reference", "subject": "expenses", "body": "Scan the receipts." },
+    { "slug": "talk-slides-template", "description": "The owner's talk slides use the club template and no more than twelve slides.", "kind": "lesson", "subject": "talks", "body": "Speaker notes on every slide." }
+  ]
+}

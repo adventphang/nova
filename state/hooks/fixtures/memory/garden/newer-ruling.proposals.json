@@ -1,0 +1,11 @@
+{
+ "date": "2026-10-19",
+ "proposals": [
+  {
+   "op": "SUPERSEDE",
+   "old": "digest-five-lines",
+   "new": "digest-ten-lines",
+   "why": "the owner first capped the digest at five lines, then allowed ten."
+  }
+ ]
+}

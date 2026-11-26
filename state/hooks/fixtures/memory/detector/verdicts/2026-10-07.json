@@ -1,0 +1,4 @@
+{"date": "2026-10-07", "verdicts": [
+  {"id": "e-c0ffee05-1007a0010000", "verdict": "one-off", "quote": null, "subject": null, "routed_to": null, "slug": null},
+  {"id": "e-c0ffee05-1007a0020000", "verdict": "missed", "quote": "Check that doc first for anything about the trip", "subject": "coast-trip", "routed_to": "memory", "slug": null}
+]}

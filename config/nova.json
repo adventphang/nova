@@ -1,0 +1,8 @@
+{
+  "_comment": "Owner settings, written by node ops/setup.mjs. Hand edits are fine; keep the shape.",
+  "assistantName": null,
+  "ownerName": null,
+  "ownerTelegramChatId": null,
+  "timezone": null,
+  "offHours": { "start": "22:00", "end": "07:30" }
+}

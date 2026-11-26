@@ -1,0 +1,10 @@
+{
+  "requestShape": "background",
+  "requestNonInteractive": true,
+  "agentType": "nova-orchestrator",
+  "description": "Synthetic orchestrator",
+  "toolUseId": "toolu_SYNTH01",
+  "spawnDepth": 1,
+  "model": "opus",
+  "finished": true
+}

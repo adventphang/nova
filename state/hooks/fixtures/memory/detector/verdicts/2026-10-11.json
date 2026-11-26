@@ -1,0 +1,4 @@
+{"date": "2026-10-11", "verdicts": [
+  {"id": "e-c0ffee05-1011a0010000", "verdict": "one-off", "quote": null, "subject": null, "routed_to": null, "slug": null},
+  {"id": "e-c0ffee05-1011a0020000", "verdict": "repeat", "quote": "Priya is the book club, Pria is the allotment, they are not the same person", "subject": "pria-dunmore", "routed_to": "memory", "slug": "priya-vs-pria"}
+]}

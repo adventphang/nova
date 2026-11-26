@@ -1,0 +1,227 @@
+{
+  "_comment": "Scrub precision fixture. Invented, never real: every name, address, number and id is made up. See README.md. {{NAME}} placeholders are fake credentials that scrub.precision.test.mjs builds at run time, so this file holds none.",
+  "lookalikes": [
+    {
+      "slug": "car-fixes-must-work-on-5g",
+      "looksLike": [
+        "high-entropy"
+      ],
+      "shape": "A slug with a digit and a body naming other kebab slugs, which a scrub that scores slugs reads as opaque tokens.",
+      "input": {
+        "slug": "car-fixes-must-work-on-5g",
+        "rule": "A car app fix counts as done only once it works on 5G mobile data as well as Wi-Fi",
+        "description": "Test every car app fix on 5G, not only Wi-Fi",
+        "type": "feedback",
+        "body": "A car app fix counts as done only once the app works on the phone's 5G data as well as on Wi-Fi.\n\nHow to apply: before reporting a car app fix done, test it on 5G. Related: car-app-restart-on-5g-drop and parking-meter-relay-backup-fallback."
+      },
+      "expectRedacted": []
+    },
+    {
+      "slug": "coast-trip-itinerary-doc",
+      "looksLike": [
+        "high-entropy"
+      ],
+      "shape": "A bare cloud document id in prose.",
+      "input": {
+        "slug": "coast-trip-itinerary-doc",
+        "rule": "The coast trip plan lives in one Google Doc; answer trip questions against it",
+        "description": "The coast trip itinerary doc is the source for trip questions",
+        "type": "project",
+        "body": "The coast trip itinerary is one Google Doc (id 1FakeDocQw7Er2Ty9Ui4Op6As8Df0GhJkLz3Xc). Answer any question about the cottage, the ferry or the walks against its dates, bookings and still-to-book list. As of 6 Oct the cottage (5–7 Nov) and two ferry crossings were still to book. No booking without the owner's word."
+      },
+      "expectRedacted": []
+    },
+    {
+      "slug": "photo-backup-export",
+      "looksLike": [
+        "high-entropy",
+        "high-entropy"
+      ],
+      "shape": "Two GUIDs (a sync connection and a vault), one beside the word secret.",
+      "input": {
+        "slug": "photo-backup-export",
+        "rule": "Family photos leave the backup service only through a scheduled export",
+        "description": "Photo backup: export only through a scheduled export run",
+        "type": "reference",
+        "body": "- The photo library syncs through connection 7c1e4a90-3b2d-4f6e-8a15-c9d2e0b74f38 that exports 14 and 17 use.\n- Albums cannot be downloaded whole from the web page. Export them with a scheduled run that writes them encrypted; the secret vault is 2e9f6b13-5a7c-4d08-b1e4-83f0c6a9d25e. Delete the run afterwards."
+      },
+      "expectRedacted": []
+    },
+    {
+      "slug": "write-like-owner-warm",
+      "looksLike": [
+        "phi"
+      ],
+      "shape": "Clinic business words (clinical, triage, patient, admission) with no person in sight.",
+      "input": {
+        "slug": "write-like-owner-warm",
+        "rule": "When writing as the owner, write warm, never clinical",
+        "description": "Write in the owner's voice warmly, never clinical",
+        "type": "feedback",
+        "body": "Write warm, never clinical. Open together (\"we\"), lead with what is working well, invite ideas, and leave out logistics the invite already carries.\n\nThe same warmth applies to notes for the clinical, triage and patient admission volunteers at the school fete first-aid tent."
+      },
+      "expectRedacted": []
+    },
+    {
+      "slug": "book-club-page-tracking",
+      "looksLike": [
+        "email",
+        "high-entropy"
+      ],
+      "shape": "A page owner's email address and a wiki document slug with a mixed-case id tail.",
+      "input": {
+        "slug": "book-club-page-tracking",
+        "rule": "Watch the book club reading page for date changes and tell the owner",
+        "description": "Track the book club reading page for date changes",
+        "type": "project",
+        "body": "Track edits to the book club reading page (doc book-club-2027-Xq8Lm2Pz7Wk). Tell the owner when its keeper, pm.lead@example.test, moves a date."
+      },
+      "expectRedacted": [
+        "email"
+      ]
+    }
+  ],
+  "credentials": [
+    {
+      "name": "private key block",
+      "class": "private-key",
+      "secret": "-----BEGIN OPENSSH PRIVATE KEY-----",
+      "body": "The deploy key was pasted as {{SECRET}} in the old notes."
+    },
+    {
+      "name": "JWT",
+      "class": "bearer-jwt",
+      "secret": "{{JWT}}",
+      "body": "The portal call carried {{SECRET}} in its header."
+    },
+    {
+      "name": "bearer header",
+      "class": "bearer-jwt",
+      "secret": "Bearer {{OPAQUE}}abcdefghij",
+      "body": "Send {{SECRET}} with each portal call."
+    },
+    {
+      "name": "GitHub token",
+      "class": "api-key",
+      "secret": "{{GITHUB_TOKEN}}",
+      "body": "The backup job pushes with {{SECRET}} from its config."
+    },
+    {
+      "name": "AWS key id",
+      "class": "api-key",
+      "secret": "{{AWS_KEY_ID}}",
+      "body": "The backup bucket uses access key {{SECRET}} today."
+    },
+    {
+      "name": "password assignment",
+      "class": "api-key",
+      "secret": "Summer2026!",
+      "body": "The garage keypad login is password: {{SECRET}} for the side door."
+    },
+    {
+      "name": "secret beside its keyword",
+      "class": "high-entropy",
+      "secret": "{{OPAQUE}}",
+      "body": "The thermostat client secret is {{SECRET}} until it rotates."
+    },
+    {
+      "name": "NAME=value assignment",
+      "class": "high-entropy",
+      "secret": "{{OPAQUE}}",
+      "body": "Set THERMOSTAT_CLIENT_KEY_VALUE={{SECRET}} before the export."
+    },
+    {
+      "name": "card number",
+      "class": "pan",
+      "secret": "4242424242424242",
+      "body": "The household card {{SECRET}} pays for the cloud storage."
+    }
+  ],
+  "phi": [
+    {
+      "name": "titled name with a diagnosis",
+      "identifying": [
+        "Tom Okoro",
+        "diabetes"
+      ],
+      "body": "The fete rota is due Friday. Mr Tom Okoro was diagnosed with diabetes last month. Keep the rota review on Tuesdays."
+    },
+    {
+      "name": "patient name with symptoms",
+      "identifying": [
+        "Lena Marsh",
+        "symptoms"
+      ],
+      "body": "Patient Lena Marsh reported new symptoms after the medication change.\nThe first-aid lead approves the slot list."
+    },
+    {
+      "name": "MRN with a treatment",
+      "identifying": [
+        "00482913",
+        "insulin"
+      ],
+      "body": "MRN 00482913 is on insulin and needs a morning slot. Keep rota reviews on Tuesdays."
+    },
+    {
+      "name": "national id with a condition",
+      "identifying": [
+        "123456789",
+        "hypertension"
+      ],
+      "body": "The rota runs on Tuesdays. Passport 123456789 has hypertension, so book the early slot."
+    },
+    {
+      "name": "date of birth with an allergy",
+      "identifying": [
+        "1961-03-14",
+        "penicillin"
+      ],
+      "body": "Use the short form for the first-aid tent. DOB 1961-03-14, allergic to penicillin."
+    },
+    {
+      "name": "the owner with a condition",
+      "identifying": [
+        "hypertension"
+      ],
+      "body": "Keep rota reviews on Tuesdays. The owner is managing hypertension, so keep their mornings light."
+    },
+    {
+      "name": "the owner with a medication",
+      "identifying": [
+        "medication"
+      ],
+      "body": "Keep rota reviews on Tuesdays. The owner started a new medication this week."
+    },
+    {
+      "name": "Owner with a symptom",
+      "identifying": [
+        "symptoms"
+      ],
+      "body": "Owner mentioned symptoms after the flight, so move the 9am.\nKeep rota reviews on Tuesdays."
+    }
+  ],
+  "mustPass": [
+    {
+      "name": "a business-word sentence about the owner",
+      "input": {
+        "slug": "owner-wants-clinical-tone",
+        "rule": "the owner wants clinical tone in the first-aid summary",
+        "description": "the owner wants clinical tone in first-aid summaries",
+        "type": "preference",
+        "body": "the owner wants clinical tone in the first-aid summary. The owner reviews the triage and patient admission figures from the fete tent on Mondays."
+      }
+    }
+  ],
+  "phiOwnTurn": {
+    "_comment": "First person counts as the owner only in the owner's own turn (phiSpans(text, { ownTurn: true }), as capture passes it). In a note Nova writes, \"I\" is Nova.",
+    "redacted": [
+      "My blood pressure was high this morning, so keep the afternoon free.",
+      "I am on insulin now; book lunch at noon.",
+      "The doctor gave me new medication."
+    ],
+    "passes": [
+      "I want clinical tone in the fete rota.",
+      "Tell me when the triage rota is ready."
+    ]
+  }
+}

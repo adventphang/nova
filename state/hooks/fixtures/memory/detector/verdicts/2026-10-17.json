@@ -1,0 +1,4 @@
+{"date": "2026-10-17", "verdicts": [
+  {"id": "e-c0ffee05-1017a0010000", "verdict": "one-off", "quote": null, "subject": null, "routed_to": null, "slug": null},
+  {"id": "e-c0ffee05-1017a0020000", "verdict": "missed", "quote": "Always link the related issues and attach the evidence when you raise a GitHub issue", "subject": "github-issues", "routed_to": "procedures/github-issues.md", "slug": null}
+]}

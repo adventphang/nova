@@ -1,0 +1,13 @@
+state/*
+!state/hooks/
+!state/self-improve-lessons.jsonl
+*.log
+.claude/settings.local.json
+.claude/scheduled_tasks.json
+.claude/scheduled_tasks.lock
+.claude/*.lock
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

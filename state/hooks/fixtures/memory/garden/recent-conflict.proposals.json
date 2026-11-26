@@ -1,0 +1,11 @@
+{
+ "date": "2026-10-19",
+ "proposals": [
+  {
+   "op": "SUPERSEDE",
+   "old": "calls-before-six",
+   "new": "calls-until-eight",
+   "why": "One ruling ends calls at six, the other allows them until eight; neither says it replaces the other."
+  }
+ ]
+}

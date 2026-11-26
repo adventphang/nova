@@ -1,0 +1,25 @@
+{
+  "_comment": "The launcher's one config (ops/launcher.mjs). command is the launch command typed into the pane; it must start claude and must not continue or resume a transcript. The launcher sets NOVA_LIVE=1 (this session alone is Nova) and TELEGRAM_STATE_DIR (her token, allowlist and Telegram inbox in state/telegram/) for it. remoteControl adds --remote-control with her name from config/nova.json, so the owner reaches her from the Claude app too. wakeLine must lead with [nova-internal:launcher]; the launcher refuses one the turn classifier would take for the owner. dialogs is the allowlist of start-up screens the launcher may answer, each with the exact keys to press; any other screen stops the launch for the owner. firstRun names Claude Code's own first-run prompts by their stable text (every require phrase present, whitespace collapsed): only the owner answers them, by opening Claude Code in this folder once, so the launcher stops at once with reason first-run-prompt and presses nothing. stalePoller ends a Telegram poller left by a session that died hard, only when every check holds (right process name, marker in its command line, started before bot.pid was written, no live owner other than a wrapper); processName and wrapperNames are given per OS. Times are in seconds unless the name says otherwise.",
+  "session": "nova",
+  "paneSize": [200, 50],
+  "command": ["claude", "--channels", "plugin:telegram@claude-plugins-official"],
+  "remoteControl": true,
+  "wakeLine": "[nova-internal:launcher] Session start by the launcher. Run your boot routine.",
+  "dialogs": [],
+  "firstRun": [
+    { "id": "trust-folder", "require": ["Is this a project you created or one you trust?", "Yes, I trust this folder"] },
+    { "id": "external-imports", "require": ["Allow external CLAUDE.md file imports?", "Yes, allow external imports"] }
+  ],
+  "stalePoller": {
+    "enabled": true,
+    "processName": { "win32": "bun.exe", "linux": "bun" },
+    "commandLineIncludes": "server.ts",
+    "wrapperNames": { "win32": ["bun.exe", "cmd.exe"], "linux": ["bun", "sh", "bash"] },
+    "waitSec": 12
+  },
+  "pollMs": 1000,
+  "startTimeoutSec": 180,
+  "stableSec": 25,
+  "wakeConfirmSec": 90,
+  "lockStaleSec": 600
+}

@@ -1,0 +1,17 @@
+{
+ "date": "2026-10-19",
+ "proposals": [
+  { "op": "MERGE", "keep": "hotel-lesson", "retire": "flights-aisle", "why": "cross-subject" },
+  { "op": "MERGE", "keep": "hotel-lesson", "retire": "ghost-note", "why": "no such note" },
+  { "op": "MERGE", "keep": "hotel-lesson", "retire": "hotel-late", "why": "saved after the night was prepared" },
+  { "op": "SUPERSEDE", "old": "hotel-near-office", "new": "hotel-lesson", "why": "a ruling replaced by Nova's own note" },
+  { "op": "MERGE", "keep": "hotel-lesson", "retire": "hotel-pinned", "why": "retiring a pinned note would unpin it" },
+  { "op": "SUPERSEDE", "old": "hotel-lesson", "new": "hotel-fenced", "why": "a fenced reference replacing Nova's own note" },
+  { "op": "SUPERSEDE", "old": "hotel-fenced", "new": "hotel-lesson", "why": "the new note is the older" },
+  { "op": "MERGE", "keep": "hotel-near-office", "retire": "hotel-lesson", "description": "Book whichever hotel is cheapest.", "why": "a new hook on a ruling" },
+  { "op": "MERGE", "keep": "hotel-near-office", "retire": "hotel-lesson", "body": "Book a hotel within walking distance of the office.\nAlways book the executive floor.", "why": "new words in a ruling" },
+  { "op": "MERGE", "keep": "hotel-lesson", "retire": "hotel-fenced", "body": "Ask for a quiet room.", "why": "drops a line of the kept note" },
+  { "op": "DELETE", "target_slug": "hotel-lesson", "why": "not a gardener proposal" },
+  "MERGE everything into hotel-lesson"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+  "_comment": "The host's one config (ops/clock/host.mjs). The watchdog's thresholds live here, so nothing inside the session loosens its own watchdog. Times are in the unit their name says. waitingRealertMinutes is how often a launch stopped at a screen is told again while it still waits; the host never answers the screen or replaces the session. telegramPoller marks the session's Telegram poller (the plugin's bun process, its command line naming the telegram plugin); processName is given per OS. heartbeat is the optional off-machine dead-man ping (ops/clock/heartbeat.mjs); the host refuses a cadence that would outrun checkPeriodMinutes and checkGraceMinutes. restart is the restart handler on the owner's word (ops/clock/restart.mjs): how old the quoted message and the request may be, what holds a restart off (quietSec of no activity, the heavy locks, judged live for lockLiveMinutes after their last write), and how long the host waits for the session to exit, boot and bring Telegram back. schedule is the clock (ops/clock/schedule.mjs): every tick the host reads crons.json, ops/clock/oneshots.json and ops/clock/config.json and wakes each enabled job with its own prompt. A slot no older than onTimeGraceMinutes is on time; runMaxMinutes bounds a run the job config does not bound; wakeConfirmSec is how long an inbox wake to an idle session may go without its stamp moving before the host types the fallback line; inboxSettleMs is how long a connection must stay open for a message to count as taken.",
+  "tickSec": 60,
+  "goneConfirmTicks": 2,
+  "stuckMinutes": 30,
+  "startGraceMinutes": 10,
+  "waitingRealertMinutes": 240,
+  "relaunchBackoffMinutes": [5, 15, 30, 60],
+  "holdMaxMinutes": 1440,
+  "processTableAlertTicks": 5,
+  "faultAlertTicks": 3,
+  "launchInProgressAlertAnswers": 2,
+  "telegramPoller": {
+    "enabled": true,
+    "graceMinutes": 10,
+    "processName": { "win32": "bun.exe", "linux": "bun" },
+    "commandLineIncludes": "telegram"
+  },
+  "alerts": {
+    "attempts": 3,
+    "retryMs": [2000, 6000],
+    "timeoutMs": 15000,
+    "retryLaterSec": 60,
+    "maxAgeHours": 24
+  },
+  "heartbeat": {
+    "periodSec": 300,
+    "attempts": 3,
+    "retryMs": [5000, 15000],
+    "timeoutMs": 10000,
+    "retryLaterSec": 60,
+    "checkPeriodMinutes": 5,
+    "checkGraceMinutes": 20
+  },
+  "restart": {
+    "requestMaxAgeMinutes": 10,
+    "anchorMaxAgeMinutes": 15,
+    "words": ["restart", "reboot", "relaunch"],
+    "quietSec": 90,
+    "waitMaxMinutes": 120,
+    "exitTimeoutSec": 120,
+    "exitEnterAgainSec": 10,
+    "bootTimeoutMinutes": 20,
+    "telegramGraceMinutes": 5,
+    "confirmTelegram": true,
+    "lockLiveMinutes": 30,
+    "locks": {
+      "consolidate": "state/.consolidate.lock",
+      "self-improve": "state/.self-improve.lock"
+    },
+    "handoverMaxAgeMinutes": 30
+  },
+  "missed": {
+    "maxDays": 14,
+    "maxNames": 15
+  },
+  "schedule": {
+    "enabled": true,
+    "onTimeGraceMinutes": 10,
+    "maxCatchUpDays": 14,
+    "defaultCatchUp": "skip",
+    "oneshotCatchUp": "once-within:24h",
+    "runMaxMinutes": 60,
+    "wakeConfirmSec": 120,
+    "inboxSettleMs": 1500
+  }
+}

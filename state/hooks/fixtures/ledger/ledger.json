@@ -1,0 +1,47 @@
+{
+  "v": 1,
+  "entries": [
+    {
+      "id": "p-20261020-1",
+      "what": "Example Project (DRILL): tell the owner when the fixture team replies",
+      "source": "telegram:9001",
+      "opened": "2026-10-20T10:00:00+02:00",
+      "due": null,
+      "look_again": "2026-10-21T09:00:00+02:00",
+      "closes_on": "a reply from the fixture team is read and summarised to the owner",
+      "status": "open",
+      "closed_at": null,
+      "evidence": null,
+      "note": "overdue in the fixture clock",
+      "updated_at": "2026-10-20T10:00:00+02:00"
+    },
+    {
+      "id": "p-20261020-2",
+      "what": "Example Vendor (DRILL): check the fixture invoice has landed",
+      "source": "telegram:9002",
+      "opened": "2026-10-20T11:00:00+02:00",
+      "due": "2026-10-30T17:00:00+02:00",
+      "look_again": "2026-10-28T09:00:00+02:00",
+      "closes_on": "the fixture invoice is in the fixture inbox",
+      "status": "open",
+      "closed_at": null,
+      "evidence": null,
+      "note": null,
+      "updated_at": "2026-10-20T11:00:00+02:00"
+    },
+    {
+      "id": "p-20261019-1",
+      "what": "Example Report (DRILL): send the fixture summary",
+      "source": "promises-md:7",
+      "opened": "2026-10-19T09:00:00+02:00",
+      "due": null,
+      "look_again": null,
+      "closes_on": "the summary is delivered",
+      "status": "closed",
+      "closed_at": "2026-10-19T12:00:00+02:00",
+      "evidence": "delivered, Telegram 1236",
+      "note": null,
+      "updated_at": "2026-10-19T12:00:00+02:00"
+    }
+  ]
+}

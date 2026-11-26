@@ -1,0 +1,4 @@
+{
+  "_comment": "One-shot reminders. Each entry { name, at, prompt, catch_up? } fires once at `at` (an ISO time with its offset) as a wake whose prompt leads with [nova-oneshot:<name>]; catch_up is skip or once-within:<n>m|h|d (default once-within:24h). The host never edits this file; remove an entry once it has fired.",
+  "oneshots": []
+}

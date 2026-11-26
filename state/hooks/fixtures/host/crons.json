@@ -1,0 +1,12 @@
+{
+  "_comment": "A small job manifest for host.test.mjs, shaped like Nova's crons.json. Invented jobs only.",
+  "jobs": [
+    { "name": "house-watch", "enabled": true, "cron": "3 */2 * * *", "prompt": "[nova-job:house-watch] fixture" },
+    { "name": "morning-briefing", "enabled": true, "cron": "33 7 * * *", "prompt": "[nova-job:morning-briefing] fixture" },
+    { "name": "retired-watch", "enabled": false, "cron": "* * * * *", "prompt": "[nova-job:retired-watch] fixture" },
+    { "name": "Bad Name!", "enabled": true, "cron": "0 * * * *", "prompt": "an injection fixture: a job name a template must not carry" },
+    { "name": "tasks-check", "enabled": true, "cron": "1-56/5 8-21 * * *", "prompt": "[nova-job:tasks-check] fixture" },
+    { "name": "weekday-sweep", "enabled": true, "cron": "26 18 * * 1-5", "prompt": "[nova-job:weekday-sweep] fixture" },
+    { "name": "broken-line", "enabled": true, "cron": "61 * * *", "prompt": "an unreadable schedule is skipped" }
+  ]
+}

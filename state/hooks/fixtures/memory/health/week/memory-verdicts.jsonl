@@ -1,0 +1,4 @@
+{"date":"2026-09-02","processed_at":"2026-10-19T14:00:00+08:00","delivered_at":null,"rounds":30,"verdicts":{"saved":0,"governed":0,"late":0,"missed":5,"repeat":0,"contradicts":0,"one-off":25},"rejected":0}
+{"date":"2026-10-12","processed_at":"2026-10-13T04:00:00+08:00","delivered_at":"2026-10-13T08:00:00+08:00","rounds":9,"verdicts":{"saved":0,"governed":0,"late":0,"missed":3,"repeat":0,"contradicts":0,"one-off":6},"rejected":0}
+{"date":"2026-10-18","processed_at":"2026-10-19T04:00:00+08:00","delivered_at":"2026-10-19T08:00:00+08:00","rounds":7,"verdicts":{"saved":0,"governed":1,"late":0,"missed":0,"repeat":1,"contradicts":0,"one-off":5},"rejected":0}
+{"date":"2026-10-19","processed_at":"2026-10-20T04:00:00+08:00","delivered_at":null,"rounds":15,"verdicts":{"saved":1,"governed":0,"late":1,"missed":1,"repeat":2,"contradicts":1,"one-off":9},"rejected":1}

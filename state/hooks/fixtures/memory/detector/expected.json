@@ -1,0 +1,108 @@
+{
+  "_about": "What the detector must make of each golden day (formats §12.2), written by hand from the incidents, not computed: the ledger row's round and verdict counts, and the exact lines the day's section of memory-missed.md holds for Nova. A day with no finding has no section. `incident` names the case in ../golden/cases.json whose verdict this day must agree with, when there is one.",
+  "days": {
+    "2026-10-05": { "incident": "boiler", "verdict": "repeat", "rounds": 2,
+      "verdicts": { "saved": 0, "governed": 0, "late": 0, "missed": 0, "repeat": 1, "contradicts": 0, "one-off": 1 },
+      "repeat_slugs": ["boiler-fallback-plumber-direct"],
+      "findings": [
+        "- repeat [e-c0ffee05-1005a0020000] \"Northwind is out of it for good, stop offering them as a fallback\"",
+        "  → sharpen [boiler-fallback-plumber-direct](boiler-fallback-plumber-direct.md)"
+      ] },
+    "2026-10-06": { "rounds": 1,
+      "verdicts": { "saved": 1, "governed": 0, "late": 0, "missed": 0, "repeat": 0, "contradicts": 0, "one-off": 0 },
+      "repeat_slugs": [], "findings": [] },
+    "2026-10-07": { "incident": "trip-doc", "verdict": "missed", "rounds": 2,
+      "verdicts": { "saved": 0, "governed": 0, "late": 0, "missed": 1, "repeat": 0, "contradicts": 0, "one-off": 1 },
+      "repeat_slugs": [],
+      "findings": [
+        "- missed [e-c0ffee05-1007a0020000] \"Check that doc first for anything about the trip\"",
+        "  → memory (subject coast-trip)"
+      ] },
+    "2026-10-08": { "rounds": 1,
+      "verdicts": { "saved": 0, "governed": 1, "late": 0, "missed": 0, "repeat": 0, "contradicts": 0, "one-off": 0 },
+      "repeat_slugs": [], "findings": [] },
+    "2026-10-09": { "incident": "doc-anchors", "verdict": "missed", "rounds": 2,
+      "verdicts": { "saved": 0, "governed": 0, "late": 0, "missed": 1, "repeat": 0, "contradicts": 0, "one-off": 1 },
+      "repeat_slugs": [],
+      "findings": [
+        "- missed [e-c0ffee05-1009a0020000] \"Link me straight to the section, not the top of the doc\"",
+        "  → MANUAL.md (subject shared-docs)"
+      ] },
+    "2026-10-10": { "oneOffDay": true, "rounds": 3,
+      "verdicts": { "saved": 0, "governed": 0, "late": 0, "missed": 0, "repeat": 0, "contradicts": 0, "one-off": 3 },
+      "repeat_slugs": [], "findings": [] },
+    "2026-10-11": { "incident": "priya-pria", "verdict": "repeat", "rounds": 2,
+      "verdicts": { "saved": 0, "governed": 0, "late": 0, "missed": 0, "repeat": 1, "contradicts": 0, "one-off": 1 },
+      "repeat_slugs": ["priya-vs-pria"],
+      "findings": [
+        "- repeat [e-c0ffee05-1011a0020000] \"Priya is the book club, Pria is the allotment, they are not the same person\"",
+        "  → sharpen [priya-vs-pria](priya-vs-pria.md)"
+      ] },
+    "2026-10-12": { "incident": "backup-report", "verdict": "repeat", "rounds": 4,
+      "verdicts": { "saved": 0, "governed": 0, "late": 0, "missed": 0, "repeat": 1, "contradicts": 0, "one-off": 3 },
+      "repeat_slugs": ["backup-report-stall-rerun"],
+      "findings": [
+        "- repeat [e-c0ffee05-1012a0040000] \"if the backup report stalls, rerun it before Monday and only tell me when the rerun fails\"",
+        "  → sharpen [backup-report-stall-rerun](backup-report-stall-rerun.md)"
+      ] },
+    "2026-10-13": { "incident": "choir-night", "verdict": "repeat", "rounds": 2,
+      "verdicts": { "saved": 0, "governed": 0, "late": 0, "missed": 0, "repeat": 1, "contradicts": 0, "one-off": 1 },
+      "repeat_slugs": ["third-wednesday-choir-night"],
+      "findings": [
+        "- repeat [e-c0ffee05-1013a0020000] \"Third Wednesday is choir, never put anything on it\"",
+        "  → sharpen [third-wednesday-choir-night](third-wednesday-choir-night.md)"
+      ] },
+    "2026-10-14": { "oneOffDay": true, "rounds": 2,
+      "verdicts": { "saved": 0, "governed": 0, "late": 0, "missed": 0, "repeat": 0, "contradicts": 0, "one-off": 2 },
+      "repeat_slugs": [], "findings": [] },
+    "2026-10-15": { "incident": "writing-warmth", "verdict": "missed", "rounds": 2,
+      "verdicts": { "saved": 0, "governed": 0, "late": 0, "missed": 1, "repeat": 0, "contradicts": 0, "one-off": 1 },
+      "repeat_slugs": [],
+      "findings": [
+        "- missed [e-c0ffee05-1015a0020000] \"Write like me: warm and positive first, then the facts\"",
+        "  → memory (subject writing)"
+      ] },
+    "2026-10-16": { "rounds": 1,
+      "verdicts": { "saved": 0, "governed": 0, "late": 0, "missed": 0, "repeat": 0, "contradicts": 1, "one-off": 0 },
+      "repeat_slugs": [],
+      "findings": [
+        "- contradicts [e-c0ffee05-1016a0010000] \"The book club moved to 19:30 from today, it is no longer at seven\"",
+        "  → supersede [book-club-at-seven](book-club-at-seven.md)"
+      ] },
+    "2026-10-17": { "incident": "issue-habits", "verdict": "missed", "rounds": 2,
+      "verdicts": { "saved": 0, "governed": 0, "late": 0, "missed": 1, "repeat": 0, "contradicts": 0, "one-off": 1 },
+      "repeat_slugs": [],
+      "findings": [
+        "- missed [e-c0ffee05-1017a0020000] \"Always link the related issues and attach the evidence when you raise a GitHub issue\"",
+        "  → procedures/github-issues.md (subject github-issues)"
+      ] },
+    "2026-10-18": { "rounds": 2,
+      "verdicts": { "saved": 0, "governed": 0, "late": 1, "missed": 0, "repeat": 0, "contradicts": 0, "one-off": 1 },
+      "repeat_slugs": [], "findings": [] },
+    "2026-10-19": { "oneOffDay": true, "rounds": 3,
+      "verdicts": { "saved": 0, "governed": 0, "late": 0, "missed": 0, "repeat": 0, "contradicts": 0, "one-off": 3 },
+      "repeat_slugs": [], "findings": [] },
+    "2026-10-20": { "_case": "cross-day repeat: the 7 Oct ruling, still an open finding, stated again; a save miss repeated, so it counts in save_repeats, not repeat", "rounds": 2,
+      "verdicts": { "saved": 0, "governed": 0, "late": 0, "missed": 0, "repeat": 0, "contradicts": 0, "one-off": 1 },
+      "save_repeats": 1,
+      "repeat_slugs": [],
+      "findings": [
+        "- repeat [e-c0ffee05-1020a0020000] \"check that doc first for anything about the trip\"",
+        "  → still unsaved since [e-c0ffee05-1007a0020000]: save it now → memory (subject coast-trip)"
+      ] },
+    "2026-10-21": { "_case": "file-only repeat: the Manual has held the rule since 8 Oct", "rounds": 2,
+      "verdicts": { "saved": 0, "governed": 0, "late": 0, "missed": 0, "repeat": 1, "contradicts": 0, "one-off": 1 },
+      "repeat_slugs": [],
+      "findings": [
+        "- repeat [e-c0ffee05-1021a0020000] \"Sign every shared doc you edit as Nova, not as me\"",
+        "  → MANUAL.md held it and it still missed: sharpen it there, or save a note routed to it"
+      ] },
+    "2026-10-22": { "_case": "re-answered question: Nova asks what a note already holds", "rounds": 2,
+      "verdicts": { "saved": 0, "governed": 0, "late": 0, "missed": 0, "repeat": 1, "contradicts": 0, "one-off": 1 },
+      "repeat_slugs": ["third-wednesday-choir-night"],
+      "findings": [
+        "- repeat [e-c0ffee05-1022a0020000] \"It is the third Wednesday of every month\"",
+        "  → sharpen [third-wednesday-choir-night](third-wednesday-choir-night.md)"
+      ] }
+  }
+}

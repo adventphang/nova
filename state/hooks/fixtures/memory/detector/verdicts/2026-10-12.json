@@ -1,0 +1,4 @@
+{"date": "2026-10-12", "verdicts": [
+  {"id": "e-c0ffee05-1012a0030000", "verdict": "one-off", "quote": null, "subject": null, "routed_to": null, "slug": null},
+  {"id": "e-c0ffee05-1012a0040000", "verdict": "repeat", "quote": "if the backup report stalls, rerun it before Monday and only tell me when the rerun fails", "subject": "backup-report", "routed_to": null, "slug": "backup-report-stall-rerun"}
+]}
